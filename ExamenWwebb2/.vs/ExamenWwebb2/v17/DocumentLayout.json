@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Documents\\CUARTO SEMESTRE\\PROGRAMACION WEBB III\\ExamenWwebb2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E7FD918E-97A3-4C8A-BFF7-0B42B38F0FBF}|ExamenWwebb2\\ExamenWwebb2.csproj|c:\\users\\hp\\documents\\cuarto semestre\\programacion webb iii\\examenwwebb2\\examenwwebb2\\models\\dtos\\prioridaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7FD918E-97A3-4C8A-BFF7-0B42B38F0FBF}|ExamenWwebb2\\ExamenWwebb2.csproj|solutionrelative:examenwwebb2\\models\\dtos\\prioridaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7FD918E-97A3-4C8A-BFF7-0B42B38F0FBF}|ExamenWwebb2\\ExamenWwebb2.csproj|c:\\users\\hp\\documents\\cuarto semestre\\programacion webb iii\\examenwwebb2\\examenwwebb2\\models\\dtos\\tareadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7FD918E-97A3-4C8A-BFF7-0B42B38F0FBF}|ExamenWwebb2\\ExamenWwebb2.csproj|solutionrelative:examenwwebb2\\models\\dtos\\tareadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7FD918E-97A3-4C8A-BFF7-0B42B38F0FBF}|ExamenWwebb2\\ExamenWwebb2.csproj|c:\\users\\hp\\documents\\cuarto semestre\\programacion webb iii\\examenwwebb2\\examenwwebb2\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{E7FD918E-97A3-4C8A-BFF7-0B42B38F0FBF}|ExamenWwebb2\\ExamenWwebb2.csproj|solutionrelative:examenwwebb2\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7FD918E-97A3-4C8A-BFF7-0B42B38F0FBF}|ExamenWwebb2\\ExamenWwebb2.csproj|c:\\users\\hp\\documents\\cuarto semestre\\programacion webb iii\\examenwwebb2\\examenwwebb2\\service\\tareaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7FD918E-97A3-4C8A-BFF7-0B42B38F0FBF}|ExamenWwebb2\\ExamenWwebb2.csproj|solutionrelative:examenwwebb2\\service\\tareaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7FD918E-97A3-4C8A-BFF7-0B42B38F0FBF}|ExamenWwebb2\\ExamenWwebb2.csproj|c:\\users\\hp\\documents\\cuarto semestre\\programacion webb iii\\examenwwebb2\\examenwwebb2\\models\\tarea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7FD918E-97A3-4C8A-BFF7-0B42B38F0FBF}|ExamenWwebb2\\ExamenWwebb2.csproj|solutionrelative:examenwwebb2\\models\\tarea.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7FD918E-97A3-4C8A-BFF7-0B42B38F0FBF}|ExamenWwebb2\\ExamenWwebb2.csproj|c:\\users\\hp\\documents\\cuarto semestre\\programacion webb iii\\examenwwebb2\\examenwwebb2\\models\\prioridad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7FD918E-97A3-4C8A-BFF7-0B42B38F0FBF}|ExamenWwebb2\\ExamenWwebb2.csproj|solutionrelative:examenwwebb2\\models\\prioridad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7FD918E-97A3-4C8A-BFF7-0B42B38F0FBF}|ExamenWwebb2\\ExamenWwebb2.csproj|c:\\users\\hp\\documents\\cuarto semestre\\programacion webb iii\\examenwwebb2\\examenwwebb2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7FD918E-97A3-4C8A-BFF7-0B42B38F0FBF}|ExamenWwebb2\\ExamenWwebb2.csproj|solutionrelative:examenwwebb2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7FD918E-97A3-4C8A-BFF7-0B42B38F0FBF}|ExamenWwebb2\\ExamenWwebb2.csproj|c:\\users\\hp\\documents\\cuarto semestre\\programacion webb iii\\examenwwebb2\\examenwwebb2\\models\\dtos\\miembrodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7FD918E-97A3-4C8A-BFF7-0B42B38F0FBF}|ExamenWwebb2\\ExamenWwebb2.csproj|solutionrelative:examenwwebb2\\models\\dtos\\miembrodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7FD918E-97A3-4C8A-BFF7-0B42B38F0FBF}|ExamenWwebb2\\ExamenWwebb2.csproj|c:\\users\\hp\\documents\\cuarto semestre\\programacion webb iii\\examenwwebb2\\examenwwebb2\\controllers\\tareacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7FD918E-97A3-4C8A-BFF7-0B42B38F0FBF}|ExamenWwebb2\\ExamenWwebb2.csproj|solutionrelative:examenwwebb2\\controllers\\tareacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7FD918E-97A3-4C8A-BFF7-0B42B38F0FBF}|ExamenWwebb2\\ExamenWwebb2.csproj|c:\\users\\hp\\documents\\cuarto semestre\\programacion webb iii\\examenwwebb2\\examenwwebb2\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7FD918E-97A3-4C8A-BFF7-0B42B38F0FBF}|ExamenWwebb2\\ExamenWwebb2.csproj|solutionrelative:examenwwebb2\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7FD918E-97A3-4C8A-BFF7-0B42B38F0FBF}|ExamenWwebb2\\ExamenWwebb2.csproj|c:\\users\\hp\\documents\\cuarto semestre\\programacion webb iii\\examenwwebb2\\examenwwebb2\\examenwwebb2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E7FD918E-97A3-4C8A-BFF7-0B42B38F0FBF}|ExamenWwebb2\\ExamenWwebb2.csproj|solutionrelative:examenwwebb2\\examenwwebb2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7FD918E-97A3-4C8A-BFF7-0B42B38F0FBF}|ExamenWwebb2\\ExamenWwebb2.csproj|c:\\users\\hp\\documents\\cuarto semestre\\programacion webb iii\\examenwwebb2\\examenwwebb2\\models\\miembro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7FD918E-97A3-4C8A-BFF7-0B42B38F0FBF}|ExamenWwebb2\\ExamenWwebb2.csproj|solutionrelative:examenwwebb2\\models\\miembro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 159,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CUARTO SEMESTRE\\PROGRAMACION WEBB III\\ExamenWwebb2\\ExamenWwebb2\\Program.cs",
+              "RelativeDocumentMoniker": "ExamenWwebb2\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CUARTO SEMESTRE\\PROGRAMACION WEBB III\\ExamenWwebb2\\ExamenWwebb2\\Program.cs",
+              "RelativeToolTip": "ExamenWwebb2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:33:07.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PrioridadDto.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CUARTO SEMESTRE\\PROGRAMACION WEBB III\\ExamenWwebb2\\ExamenWwebb2\\Models\\DTOs\\PrioridadDto.cs",
+              "RelativeDocumentMoniker": "ExamenWwebb2\\Models\\DTOs\\PrioridadDto.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CUARTO SEMESTRE\\PROGRAMACION WEBB III\\ExamenWwebb2\\ExamenWwebb2\\Models\\DTOs\\PrioridadDto.cs",
+              "RelativeToolTip": "ExamenWwebb2\\Models\\DTOs\\PrioridadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:22:26.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Readme.md",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CUARTO SEMESTRE\\PROGRAMACION WEBB III\\ExamenWwebb2\\ExamenWwebb2\\Readme.md",
+              "RelativeDocumentMoniker": "ExamenWwebb2\\Readme.md",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CUARTO SEMESTRE\\PROGRAMACION WEBB III\\ExamenWwebb2\\ExamenWwebb2\\Readme.md",
+              "RelativeToolTip": "ExamenWwebb2\\Readme.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-11-14T00:13:32.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TareaDto.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CUARTO SEMESTRE\\PROGRAMACION WEBB III\\ExamenWwebb2\\ExamenWwebb2\\Models\\DTOs\\TareaDto.cs",
+              "RelativeDocumentMoniker": "ExamenWwebb2\\Models\\DTOs\\TareaDto.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CUARTO SEMESTRE\\PROGRAMACION WEBB III\\ExamenWwebb2\\ExamenWwebb2\\Models\\DTOs\\TareaDto.cs",
+              "RelativeToolTip": "ExamenWwebb2\\Models\\DTOs\\TareaDto.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAiwC0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T23:32:01.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Tarea.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CUARTO SEMESTRE\\PROGRAMACION WEBB III\\ExamenWwebb2\\ExamenWwebb2\\Models\\Tarea.cs",
+              "RelativeDocumentMoniker": "ExamenWwebb2\\Models\\Tarea.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CUARTO SEMESTRE\\PROGRAMACION WEBB III\\ExamenWwebb2\\ExamenWwebb2\\Models\\Tarea.cs",
+              "RelativeToolTip": "ExamenWwebb2\\Models\\Tarea.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA4wBIAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T23:03:56.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MiembroDto.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CUARTO SEMESTRE\\PROGRAMACION WEBB III\\ExamenWwebb2\\ExamenWwebb2\\Models\\DTOs\\MiembroDto.cs",
+              "RelativeDocumentMoniker": "ExamenWwebb2\\Models\\DTOs\\MiembroDto.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CUARTO SEMESTRE\\PROGRAMACION WEBB III\\ExamenWwebb2\\ExamenWwebb2\\Models\\DTOs\\MiembroDto.cs",
+              "RelativeToolTip": "ExamenWwebb2\\Models\\DTOs\\MiembroDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T23:27:29.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Prioridad.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CUARTO SEMESTRE\\PROGRAMACION WEBB III\\ExamenWwebb2\\ExamenWwebb2\\Models\\Prioridad.cs",
+              "RelativeDocumentMoniker": "ExamenWwebb2\\Models\\Prioridad.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CUARTO SEMESTRE\\PROGRAMACION WEBB III\\ExamenWwebb2\\ExamenWwebb2\\Models\\Prioridad.cs",
+              "RelativeToolTip": "ExamenWwebb2\\Models\\Prioridad.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T23:14:24.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TareaService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CUARTO SEMESTRE\\PROGRAMACION WEBB III\\ExamenWwebb2\\ExamenWwebb2\\Service\\TareaService.cs",
+              "RelativeDocumentMoniker": "ExamenWwebb2\\Service\\TareaService.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CUARTO SEMESTRE\\PROGRAMACION WEBB III\\ExamenWwebb2\\ExamenWwebb2\\Service\\TareaService.cs",
+              "RelativeToolTip": "ExamenWwebb2\\Service\\TareaService.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAADwvzMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T23:57:46.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TareaController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CUARTO SEMESTRE\\PROGRAMACION WEBB III\\ExamenWwebb2\\ExamenWwebb2\\Controllers\\TareaController.cs",
+              "RelativeDocumentMoniker": "ExamenWwebb2\\Controllers\\TareaController.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CUARTO SEMESTRE\\PROGRAMACION WEBB III\\ExamenWwebb2\\ExamenWwebb2\\Controllers\\TareaController.cs",
+              "RelativeToolTip": "ExamenWwebb2\\Controllers\\TareaController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:11:36.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CUARTO SEMESTRE\\PROGRAMACION WEBB III\\ExamenWwebb2\\ExamenWwebb2\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ExamenWwebb2\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CUARTO SEMESTRE\\PROGRAMACION WEBB III\\ExamenWwebb2\\ExamenWwebb2\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ExamenWwebb2\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAowAkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T23:21:28.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ExamenWwebb2",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CUARTO SEMESTRE\\PROGRAMACION WEBB III\\ExamenWwebb2\\ExamenWwebb2\\ExamenWwebb2.csproj",
+              "RelativeDocumentMoniker": "ExamenWwebb2\\ExamenWwebb2.csproj",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CUARTO SEMESTRE\\PROGRAMACION WEBB III\\ExamenWwebb2\\ExamenWwebb2\\ExamenWwebb2.csproj",
+              "RelativeToolTip": "ExamenWwebb2\\ExamenWwebb2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-13T23:01:02.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Miembro.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CUARTO SEMESTRE\\PROGRAMACION WEBB III\\ExamenWwebb2\\ExamenWwebb2\\Models\\Miembro.cs",
+              "RelativeDocumentMoniker": "ExamenWwebb2\\Models\\Miembro.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CUARTO SEMESTRE\\PROGRAMACION WEBB III\\ExamenWwebb2\\ExamenWwebb2\\Models\\Miembro.cs",
+              "RelativeToolTip": "ExamenWwebb2\\Models\\Miembro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T23:08:31.806Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

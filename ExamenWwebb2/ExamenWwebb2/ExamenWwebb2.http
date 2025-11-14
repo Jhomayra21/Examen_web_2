@@ -1,0 +1,6 @@
+@ExamenWwebb2_HostAddress = http://localhost:5299
+
+GET {{ExamenWwebb2_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
